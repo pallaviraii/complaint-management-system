@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Complaint System</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <h1>Complaint Management System</h1>
+
+  <h2 id="formTitle">Add Complaint</h2>
+  <input type="text" id="name" placeholder="Your name">
+  <input type="email" id="email" placeholder="Your email">
+  <textarea id="subject" placeholder="Complaint subject"></textarea>
+
+  <button id="saveBtn" onclick="saveComplaint()">Submit</button>
+  <button id="cancelBtn" onclick="cancelEdit()" style="display:none;">Cancel</button>
+
+  <h2>All Complaints</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Subject</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="index.js"></script>
+
+</body>
+</html>

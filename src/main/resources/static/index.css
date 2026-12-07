@@ -1,0 +1,65 @@
+/* Page background and default text color */
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+  text-align: center;
+  background-color: #eaf2fb;   /* light blue background */
+  color: #333333;              /* dark grey text */
+}
+
+/* Headings */
+h1 {
+  color: #1f4e8c;              /* dark blue title */
+}
+
+h2 {
+  color: #2e75b6;              /* medium blue sub-headings */
+}
+
+/* Input boxes */
+input,
+textarea {
+  display: block;
+  margin: 0 auto 10px auto;
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #2e75b6;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+
+/* All buttons */
+button {
+  padding: 7px 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #2e75b6;   /* blue buttons */
+  color: white;
+}
+
+button:hover {
+  background-color: #1f4e8c;   /* darker blue when mouse is over */
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  margin: 20px auto;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  border: 1px solid #b0c4de;
+  padding: 8px;
+}
+
+th {
+  background-color: #2e75b6;   /* blue header row */
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f7fc;   /* light stripe on every second row */
+}
